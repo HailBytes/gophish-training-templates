@@ -49,7 +49,7 @@ HailBytes SAT is built for teams that need results without the ops overhead: a h
   <img src="docs/images/email-templates.png" alt="Sample phishing email templates: Microsoft sign-in alert, DocuSign signature request, Amazon order problem, and Okta verification" width="100%" />
 </div>
 
-### Email Templates (91 Templates Across 27 Industries)
+### Email Templates (114 Templates Across 28 Categories)
 
 > 📖 **[Browse the full template catalog →](docs/CATALOG.md)** — an auto-generated index of every template with its attack vector, difficulty, and estimated click rate.
 
@@ -70,6 +70,7 @@ HailBytes SAT is built for teams that need results without the ops overhead: a h
 - **Utilities**: Billing credits, service notifications, account management
 - **LATAM / Portuguese**: Banking alerts, IT helpdesk, HR onboarding, government (Brazil)
 - **LATAM / Spanish**: Microsoft 365, banking alerts, IT helpdesk, tax authority (SAT)
+- **German**: Microsoft 365, IT helpdesk, HR and payroll, tax authority (ELSTER), parcel delivery
 - Multi-industry coverage for comprehensive training programs
 
 
@@ -140,6 +141,7 @@ gophish-training-templates/
 ├── education/           # (2)  Student portals, financial aid
 ├── entertainment/       # (2)  Entertainment & rewards (Spotify, Starbucks)
 ├── financial/           # (2)  Banking, wire transfers, payments
+├── german/              # (23) German-language templates
 ├── government/          # (4)  Government & regulatory agency lures
 ├── healthcare/          # (3)  HIPAA, patient portals, insurance
 ├── hospitality/         # (3)  Hotel & travel booking services

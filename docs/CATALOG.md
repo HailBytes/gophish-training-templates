@@ -12,9 +12,9 @@ the enterprise-ready successor to GoPhish, which imports this metadata directly.
 
 ## Summary
 
-- **Templates:** 91
-- **Categories:** 27
-- **Most recent update:** 2026-06-26
+- **Templates:** 114
+- **Categories:** 28
+- **Most recent update:** 2026-11-11
 
 ### `ai-tools` — ai-tools
 
@@ -117,6 +117,38 @@ _Phishing templates targeting financial transactions and banking_
 |---|---|---|---|---|---|
 | Federal Reserve Wire Transfer Alert | [`wire_transfer.html`](financial/wire_transfer.html) | credential_harvest | advanced | 20-40% | 3 |
 | Skype Credit/Payment Notice | [`skype_payment.html`](financial/skype_payment.html) | credential_harvest | intermediate | 30-50% | 3 |
+
+### `german` — german (de)
+
+**Industry:** Cross-industry  ·  **Templates:** 23
+
+_German-language phishing simulation templates for German-speaking enterprise and public-sector environments. Scenarios include Microsoft 365 account security, IT helpdesk and mailbox lures, HR and payroll, Adobe Acrobat Sign, AI tools (Copilot, ChatGPT), social media (LinkedIn, Instagram), parcel delivery (DHL), QR-code (quishing), SMS (smishing), and German tax-authority (ELSTER) impersonation._
+
+| Template | File | Vector | Difficulty | Est. Click Rate | Subject Lines |
+|---|---|---|---|---|---|
+| Microsoft 365 – Verdächtige Anmeldung | [`microsoft_security.html`](german/microsoft_security.html) | credential_harvest | intermediate | 40-60% | 3 |
+| Microsoft 365 – Kennwort läuft ab | [`microsoft365_password_expiry.html`](german/microsoft365_password_expiry.html) | credential_harvest | beginner | 50-70% | 3 |
+| Microsoft 365 – MFA-Neuregistrierung | [`microsoft_mfa_update.html`](german/microsoft_mfa_update.html) | credential_harvest | intermediate | 40-60% | 3 |
+| Microsoft SharePoint – Dokument freigegeben | [`sharepoint_document_share.html`](german/sharepoint_document_share.html) | credential_harvest | intermediate | 40-60% | 3 |
+| Microsoft OneDrive – Dateifreigabe | [`onedrive_file_share.html`](german/onedrive_file_share.html) | credential_harvest | intermediate | 40-60% | 3 |
+| Microsoft Teams – Neue Nachricht | [`microsoft_teams_invite.html`](german/microsoft_teams_invite.html) | credential_harvest | intermediate | 40-60% | 3 |
+| Microsoft Copilot – Lizenz ausgesetzt | [`copilot_license_suspended.html`](german/copilot_license_suspended.html) | credential_harvest | intermediate | 40-60% | 3 |
+| ChatGPT Plus – Zahlung fehlgeschlagen | [`chatgpt_account_suspended.html`](german/chatgpt_account_suspended.html) | credential_harvest | intermediate | 40-60% | 3 |
+| LinkedIn – Profilhinweis | [`linkedin_reminder.html`](german/linkedin_reminder.html) | credential_harvest | beginner | 40-60% | 3 |
+| LinkedIn – InMail von Recruiter | [`linkedin_inmail.html`](german/linkedin_inmail.html) | credential_harvest | intermediate | 40-60% | 3 |
+| Instagram – Login-Warnung | [`instagram_login_alert.html`](german/instagram_login_alert.html) | credential_harvest | beginner | 40-60% | 3 |
+| DHL – Paketzustellung fehlgeschlagen | [`dhl_package.html`](german/dhl_package.html) | credential_harvest | beginner | 50-70% | 3 |
+| Microsoft 365 – MFA QR-Code (Quishing) | [`qr_code_mfa.html`](german/qr_code_mfa.html) | credential_harvest | advanced | 30-50% | 3 |
+| Finanzamt – ELSTER-Bescheid | [`elster_bescheid.html`](german/elster_bescheid.html) | credential_harvest | advanced | 30-50% | 3 |
+| IT-Sicherheit – Postfach kompromittiert | [`mailbox_compromised.html`](german/mailbox_compromised.html) | credential_harvest | intermediate | 40-60% | 3 |
+| IT – E-Mail-Postfach-Migration | [`email_issues.html`](german/email_issues.html) | credential_harvest | intermediate | 40-60% | 3 |
+| IT – Webmail-Aktualisierung | [`webmail_upgrade.html`](german/webmail_upgrade.html) | credential_harvest | beginner | 50-70% | 3 |
+| IT – Verbindliches Systemupdate | [`system_update.html`](german/system_update.html) | credential_harvest | intermediate | 40-60% | 3 |
+| Personal – Anmeldung Zusatzleistungen | [`benefits_enrollment.html`](german/benefits_enrollment.html) | credential_harvest | intermediate | 40-60% | 3 |
+| Lohnbuchhaltung – Bankverbindung aktualisieren | [`payroll_direct_deposit.html`](german/payroll_direct_deposit.html) | credential_harvest | advanced | 30-50% | 3 |
+| Personal – Jahressonderzahlung | [`year_end_bonus.html`](german/year_end_bonus.html) | credential_harvest | intermediate | 40-60% | 3 |
+| Adobe Acrobat Sign – Vertragsänderung | [`adobe_sign.html`](german/adobe_sign.html) | credential_harvest | advanced | 30-50% | 3 |
+| IT-Helpdesk – Passwort-Reset (SMS/Smishing) | [`it_helpdesk_sms.html`](german/it_helpdesk_sms.html) | credential_harvest | beginner | 50-70% | 3 |
 
 ### `government` — government
 
